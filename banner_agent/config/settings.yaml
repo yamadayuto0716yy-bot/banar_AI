@@ -1,0 +1,48 @@
+# =============================================================
+# バナー作成AIエージェント 設定ファイル
+# ※ APIキー等の秘匿情報はここに書かず .env に記載してください
+# =============================================================
+
+# --- Claude API設定（モデル・トークン上限のみ。api_keyは.env） ---
+claude:
+  model: "claude-sonnet-4-20250514"
+  max_tokens: 4096
+
+# --- Google Gemini API設定（モデル名のみ。api_keyは.env） ---
+gemini:
+  model: "gemini-2.5-flash-image"
+
+# --- バナー仕様 ---
+banner:
+  width: 1080
+  height: 1080
+  # 初回生成する案の数
+  proposal_count: 3
+
+# --- 修正ループ設定 ---
+revision:
+  # 1案あたりの最大修正回数
+  max_count: 3
+  # 完了を示すキーワード（人がこれを送信したら終了）
+  completion_keywords:
+    - "完了"
+    - "OK"
+    - "終了"
+
+# --- サーバー設定 ---
+server:
+  host: "0.0.0.0"
+  port: 5001
+
+# --- 出力設定 ---
+output:
+  # 生成画像の保存ディレクトリ
+  base_dir: "./output"
+  # セッションデータの保存ディレクトリ
+  session_dir: "./sessions"
+
+# --- ログ設定 ---
+logging:
+  level: "INFO"
+  # ログファイル出力先
+  file: "./logs/banner_agent.log"

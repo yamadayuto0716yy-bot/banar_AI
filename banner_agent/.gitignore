@@ -1,0 +1,21 @@
+# 秘匿情報（絶対にコミットしない）
+.env
+
+# 生成物・セッションデータ
+output/
+sessions/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# macOS
+.DS_Store
+
+# nohup
+nohup.out

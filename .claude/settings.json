@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(**/.env)",
+      "Read(.env)",
+      "Read(banner_agent/.env)",
+      "Edit(**/.env)",
+      "Edit(.env)",
+      "Edit(banner_agent/.env)",
+      "Write(**/.env)",
+      "Write(.env)",
+      "Write(banner_agent/.env)"
+    ]
+  }
+}

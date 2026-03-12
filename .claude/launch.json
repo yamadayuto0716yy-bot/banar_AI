@@ -1,0 +1,12 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "banner-agent",
+      "runtimeExecutable": "bash",
+      "runtimeArgs": ["-c", "cd banner_agent && exec python3 main.py"],
+      "cwd": ".",
+      "port": 5001
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(curl -s http://127.0.0.1:4040/api/requests/http)",
+      "Bash(python3 -c \"import sys,json; d=json.load\\(sys.stdin\\); [print\\(r.get\\(''request'',{}\\).get\\(''method'',''''\\), r.get\\(''request'',{}\\).get\\(''uri'',''''\\), r.get\\(''response'',{}\\).get\\(''status'',''''\\)\\) for r in d.get\\(''requests'',[]\\)]\")",
+      "Bash(python3 -c \":*)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}

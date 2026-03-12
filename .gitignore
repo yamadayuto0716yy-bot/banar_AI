@@ -1,0 +1,30 @@
+# 環境変数（APIキー） - 絶対に公開しない
+.env
+
+# 生成物・セッションデータ
+banner_agent/output/*/
+banner_agent/sessions/*.json
+banner_agent/logs/*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
